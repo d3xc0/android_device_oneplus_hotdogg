@@ -32,10 +32,13 @@ AB_OTA_PARTITIONS += \
 TARGET_SCREEN_DENSITY := 560
 
 # Partitions
+# TODO(verify): sizes below are from hotdog (7T Pro). Check them against the McLaren (`ls -l /dev/block/bootdevice/by-name`,
+# `lpdump` or `fastboot getvar all`) before flashing anything.
 -include vendor/lineage/config/BoardConfigReservedSize.mk
 BOARD_BOOTIMAGE_PARTITION_SIZE := 100663296
 BOARD_DTBOIMG_PARTITION_SIZE := 25165824
 BOARD_RECOVERYIMAGE_PARTITION_SIZE := 100663296
+# TODO(verify): hotdog value; the McLaren has 256 GB storage. Only used for userdata.img generation, not for the OTA.
 BOARD_USERDATAIMAGE_PARTITION_SIZE := 115601780736
 BOARD_SUPER_PARTITION_SIZE := 15032385536
 BOARD_SUPER_PARTITION_GROUPS := oneplus_dynamic_partitions
