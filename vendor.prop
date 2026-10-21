@@ -13,4 +13,14 @@ vendor.sensors.als_correction.sensor_gaincal_points=1050.0 800.0 450.0 0.0
 vendor.sensors.als_correction.sensor_inverse_gain=0.097 0.133 0.175 0.265
 
 # Bluetooth
-bluetooth.device.default_name=OnePlus 7T Pro
+bluetooth.device.default_name=OnePlus 7T Pro 5G McLaren
+
+# TODO(5G): compare the McLaren stock vendor/odm/system_ext props against hotdog and add the
+# NR / SDX55M related radio props here (hotdog is the 4G-only 7T Pro).
+# Radio props used by an older (Android 12.1) hotdogg tree. TODO(verify) against McLaren stock before enabling:
+#persist.radio.multisim.config=ssss
+#persist.vendor.radio.5g=1
+#persist.vendor.radio.5g_mode_pref=1
+#persist.vendor.radio.5g_mode_pref_0=1
+#persist.vendor.radio.5g_mode_pref_1=1
+#ro.telephony.default_network=33

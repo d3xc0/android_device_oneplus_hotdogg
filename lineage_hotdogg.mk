@@ -19,15 +19,18 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 PRODUCT_NAME := lineage_hotdogg
 PRODUCT_DEVICE := hotdogg
 PRODUCT_MANUFACTURER := OnePlus
-PRODUCT_MODEL := HD1911
+# Verified: ro.product.model=HD1925 in the McLaren firmware
+PRODUCT_MODEL := HD1925
 PRODUCT_BRAND := OnePlus
 
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
+# Values below are from the McLaren's own OxygenOS 12 firmware (my_manifest/build.prop, HD1925_11_F.04).
+# BuildDesc is composed in AOSP's standard format from those values.
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="OnePlus7TPro-user 12 SKQ1.211113.001 Q.202303230244 release-keys" \
-    BuildFingerprint=OnePlus/OnePlus7TPro/OnePlus7TPro:12/SKQ1.211113.001/Q.202303230244:user/release-keys \
-    DeviceName=OnePlus7TPro \
-    DeviceProduct=OnePlus7TPro \
-    SystemDevice=OnePlus7TPro \
-    SystemName=OnePlus7TPro
+    BuildDesc="OnePlus7TProNR-user 12 SKQ1.220303.001 Q.202302251721 release-keys" \
+    BuildFingerprint=OnePlus/OnePlus7TProNR/OnePlus7TProNR:12/SKQ1.220303.001/Q.202302251721:user/release-keys \
+    DeviceName=OnePlus7TProNR \
+    DeviceProduct=OnePlus7TProNR \
+    SystemDevice=OnePlus7TProNR \
+    SystemName=OnePlus7TProNR
