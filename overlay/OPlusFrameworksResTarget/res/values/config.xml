@@ -229,11 +229,13 @@
          non-zero. -->
     <integer name="config_defaultPeakRefreshRate">90</integer>
 
+    <!-- McLaren (hotdogg): the same offsets vs hotdog were found independently in the PixelOS and crDroid McLaren trees:
+         Y -292 px (2728 -> 2436), radius +6 (132 -> 138). Not hardware-verified: TODO(verify visually), revert if the circle looks off. -->
     <!-- The properties of a UDFPS sensor in pixels, in the order listed below: -->
     <integer-array name="config_udfps_sensor_props" translatable="false" >
         <item>720</item>  <!-- <item>sensorLocationX</item> -->
-        <item>2728</item> <!-- <item>sensorLocationY</item> -->
-        <item>132</item>  <!-- <item>sensorRadius</item> -->
+        <item>2436</item> <!-- <item>sensorLocationY</item> -->
+        <item>138</item>  <!-- <item>sensorRadius</item> -->
     </integer-array>
 
 </resources>

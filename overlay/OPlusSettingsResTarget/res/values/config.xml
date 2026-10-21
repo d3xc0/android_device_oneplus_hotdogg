@@ -9,6 +9,7 @@
     <bool name="config_show_smooth_display">true</bool>
 
     <!-- The radius of the enrollment progress bar, in dp -->
-    <integer name="config_udfpsEnrollProgressBar" translatable="false">137</integer>
+    <!-- McLaren: +6 vs hotdog (137), as in the crDroid McLaren tree. TODO(verify visually). -->
+    <integer name="config_udfpsEnrollProgressBar" translatable="false">143</integer>
 
 </resources>
