@@ -1,0 +1,7 @@
+# McLaren (SDX55M external modem).
+# Stock OnePlus (HD1925_11_F.04 vendor init.target.rc) and the PixelOS and crDroid McLaren trees all define this launcher.
+# init.mdm.sh runs `start vendor.mdm_helper` only when ro.baseband is mdm or mdm2. LineageOS's sm8150-common defines
+# vendor.mdm_helper (disabled) but nothing starts it, so on an external-modem phone the modem helper would never run.
+service vendor.mdm_launcher /vendor/bin/sh /vendor/bin/init.mdm.sh
+    class main
+    oneshot

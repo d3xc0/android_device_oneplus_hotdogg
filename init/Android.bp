@@ -9,3 +9,10 @@ prebuilt_etc {
     vendor: true,
     ramdisk_available: true,
 }
+
+prebuilt_etc {
+    name: "vendor.mdm_launcher.rc",
+    src: "vendor.mdm_launcher.rc",
+    sub_dir: "init",
+    vendor: true,
+}

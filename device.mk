@@ -27,6 +27,10 @@ PRODUCT_PACKAGES += \
     fstab.qcom \
     fstab.qcom.ramdisk
 
+# Modem (SDX55M external modem): start mdm_helper through the stock launcher service
+PRODUCT_PACKAGES += \
+    vendor.mdm_launcher.rc
+
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay-lineage
