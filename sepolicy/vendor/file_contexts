@@ -1,0 +1,5 @@
+# McLaren (SDX55M external modem): OnePlus's own stock policy (vendor/etc/selinux/vendor_file_contexts, HD1925_11_F.04) labels
+# the NV backup daemon like mdm_helper. mdm_helper starts it via liboemnvbk_img_helper.so; no init rc starts it.
+# The modem partitions (mdm1oemnvbktmp, mdm_oem_dycnvbk, mdm_oem_stanvbk, mdmddr) are already labeled by LineageOS's hardware/oplus sepolicy,
+# and vendor_mdm_helper already has rw access to them there.
+/(vendor|odm|system/vendor)/bin/oemnvbkdaemon u:object_r:vendor_mdm_helper_exec:s0

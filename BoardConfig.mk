@@ -16,6 +16,9 @@ DEVICE_PATH := device/oneplus/hotdogg
 BOARD_KERNEL_SEPARATED_DTBO :=
 BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
 
+# SELinux: one extra file_contexts line for the McLaren modem NV daemon (see sepolicy/vendor/file_contexts)
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+
 # A/B
 AB_OTA_PARTITIONS += \
     odm \
