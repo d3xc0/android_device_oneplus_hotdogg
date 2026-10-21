@@ -9,6 +9,13 @@ include device/oneplus/sm8150-common/BoardConfigCommon.mk
 
 DEVICE_PATH := device/oneplus/hotdogg
 
+# DTBO: the LineageOS kernel has no overlays for the McLaren (hotdogg: board-id <8 2>, project 19861).
+# Use the stock OxygenOS 12 DTBO (HD1925_11_F.04), which contains them. Checked offline: all 5 hotdogg overlays apply
+# cleanly onto base DTBs built from this kernel's 18821 directory (sm8150, sm8150-v2, sm8150p, sm8150p-v2).
+# TODO(verify on first build): out/target/product/hotdogg/dtbo.img must be this prebuilt (about 5 MB, 15 overlays).
+BOARD_KERNEL_SEPARATED_DTBO :=
+BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
+
 # A/B
 AB_OTA_PARTITIONS += \
     odm \
