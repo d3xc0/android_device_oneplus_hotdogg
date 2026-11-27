@@ -18,6 +18,9 @@ BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
 # Without BOARD_KERNEL_SEPARATED_DTBO the build no longer passes DTC_EXT; the kernel bundled dtc cannot parse its overlays.
 TARGET_KERNEL_ADDITIONAL_FLAGS += DTC_EXT=$(abspath out/host/linux-x86/bin/dtc)
 
+# Kernel: the McLaren has an external SDX55M modem, which oplus.config disables
+TARGET_KERNEL_CONFIG += vendor/hotdogg.config
+
 # SELinux: one extra file_contexts line for the McLaren modem NV daemon (see sepolicy/vendor/file_contexts)
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
