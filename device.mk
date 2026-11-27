@@ -8,6 +8,13 @@
 PRODUCT_AAPT_CONFIG := xxxhdpi
 PRODUCT_AAPT_PREF_CONFIG := xxxhdpi
 
+# Wi-Fi: this unit's second 5 GHz chain (ANT8) is dead (always ~-96 dBm) and
+# 2x2 operation makes the firmware MAC watchdog stall traffic, so run 1x1 on
+# chain 0. Must stay above the vendor inherit: the first PRODUCT_COPY_FILES
+# entry for a destination wins over the stock blob.
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_ODM)/vendor/etc/wifi/WCNSS_qcom_cfg.ini
+
 # Audio
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/audio_platform_info.xml:$(TARGET_COPY_OUT_ODM)/etc/audio_platform_info.xml \
